@@ -7,3 +7,10 @@ y ayuda a preparar respuestas sobre trámites académicos.
 
 1. Validar los archivos JSON.
 2. Ejecutar las pruebas o el mock disponible.
+
+## Integrantes
+
+- Nelson Casallas
+- Alejandra Mesa
+- Sebastian Quenan
+- Daniel Macias
